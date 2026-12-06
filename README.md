@@ -3,14 +3,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Danilo%20👋&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Computer%20Science%20%40%20UFSCar&descAlignY=56&descSize=18&animation=fadeIn" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=800&color=4FC3F7&center=true&vCenter=true&width=640&lines=Data+%26+telemetry+%40+F%C3%B3rmula+Route+UFSCar;Back-end%3A+Django+REST%2C+PostgreSQL%2C+Docker;Building+with+AI+agents+every+day;%F0%9F%A5%88+2nd+place+%E2%80%94+Hackathon+CATI+Jr.+%2B+Cloud+Labs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=800&color=4FC3F7&center=true&vCenter=true&width=640&lines=Data+%26+telemetry+%40+F%C3%B3rmula+Route+UFSCar;Software+development+with+Python;Building+with+AI+agents+every+day;%F0%9F%A5%88+2nd+place+%E2%80%94+Hackathon+CATI+Jr.+%2B+Cloud+Labs" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/danilo-selli-1006aa38b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:djovanosellijr@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://codeforces.com/profile/Danilo_Selli"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
 
 </div>
 
@@ -82,18 +81,5 @@ A bench engine control unit (ECU) for a single-cylinder 4-stroke engine, in **Mi
 - AI agents: LLM tool calling and text-to-SQL, starting with [route-telemetry-agent](https://github.com/DaniloSelliJunior/route-telemetry-agent)
 - Machine learning fundamentals and model evaluation
 - Cloud computing
-
-## 📊 GitHub activity
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaniloSelliJunior&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-  <img height="160" src="https://streak-stats.demolab.com?user=DaniloSelliJunior&theme=tokyonight&hide_border=true" />
-  <br/><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DaniloSelliJunior/DaniloSelliJunior/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DaniloSelliJunior/DaniloSelliJunior/output/github-snake.svg" />
-    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/DaniloSelliJunior/DaniloSelliJunior/output/github-snake-dark.svg" />
-  </picture>
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
