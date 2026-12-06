@@ -22,13 +22,6 @@ Computer Science student at **UFSCar** (expected 2028). I started in Electrical 
 - 🤖 **Building with AI:** I develop with LLMs (Claude, Gemini) every day, using shared context files to orchestrate coding agents and automated tests to check what they generate.
 - 🎤 **Community and leadership:** Director of Content at **SECOMP UFSCar** (Computing Week).
 
-<div align="center">
-  <img src="assets/eesc-usp-formula-sae.png" height="210" alt="EESC-USP Formula SAE car on track" />
-  <img src="assets/formula-route-ufscar.png" height="210" alt="Fórmula Route UFSCar car on track" />
-  <br/>
-  <sub><b>EESC-USP Formula SAE</b> (Head of Electronics & Data Acquisition) &nbsp;·&nbsp; <b>Fórmula Route UFSCar</b> (Software & Data Engineering)</sub>
-</div>
-
 ## 🛠️ Tech
 
 <div align="center">
@@ -88,5 +81,3 @@ A bench engine control unit (ECU) for a single-cylinder 4-stroke engine, in **Mi
 - AI agents: LLM tool calling and text-to-SQL, starting with [route-telemetry-agent](https://github.com/DaniloSelliJunior/route-telemetry-agent)
 - Machine learning fundamentals and model evaluation
 - Cloud computing
-
-<img src="assets/footer.svg" width="100%" alt="race car crossing the finish line" />
