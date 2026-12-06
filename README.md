@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Danilo%20👋&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Computer%20Science%20%40%20UFSCar&descAlignY=56&descSize=18&animation=fadeIn" width="100%" />
+<img src="assets/header.svg" width="100%" alt="Hi, I'm Danilo" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=800&color=4FC3F7&center=true&vCenter=true&width=640&lines=Data+%26+telemetry+%40+F%C3%B3rmula+Route+UFSCar;Software+development+with+Python;Building+with+AI+agents+every+day;%F0%9F%A5%88+2nd+place+%E2%80%94+Hackathon+CATI+Jr.+%2B+Cloud+Labs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=800&color=C9D1D9&center=true&vCenter=true&width=640&lines=Software+%26+Data+Engineering+%40+F%C3%B3rmula+Route;Python+%C2%B7+SQL+%C2%B7+C%2B%2B;Telemetry%2C+data+pipelines+and+embedded+systems;Building+with+AI+agents+every+day" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -21,6 +21,13 @@ Computer Science student at **UFSCar** (expected 2028). I started in Electrical 
 - ⚙️ **Back-end:** REST APIs in Python with Django REST Framework, PostgreSQL and Docker, with automated tests and CI. I also program in C, C++ and Java.
 - 🤖 **Building with AI:** I develop with LLMs (Claude, Gemini) every day, using shared context files to orchestrate coding agents and automated tests to check what they generate.
 - 🎤 **Community and leadership:** Director of Content at **SECOMP UFSCar** (Computing Week).
+
+<div align="center">
+  <img src="assets/eesc-usp-formula-sae.png" height="210" alt="EESC-USP Formula SAE car on track" />
+  <img src="assets/formula-route-ufscar.png" height="210" alt="Fórmula Route UFSCar car on track" />
+  <br/>
+  <sub><b>EESC-USP Formula SAE</b> (Head of Electronics & Data Acquisition) &nbsp;·&nbsp; <b>Fórmula Route UFSCar</b> (Software & Data Engineering)</sub>
+</div>
 
 ## 🛠️ Tech
 
@@ -82,4 +89,4 @@ A bench engine control unit (ECU) for a single-cylinder 4-stroke engine, in **Mi
 - Machine learning fundamentals and model evaluation
 - Cloud computing
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" alt="race car crossing the finish line" />
