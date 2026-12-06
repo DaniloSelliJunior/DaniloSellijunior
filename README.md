@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Hi, I'm Danilo" />
+<img src="assets/banner-cars.svg" width="100%" alt="Hi, I'm Danilo" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=800&color=C9D1D9&center=true&vCenter=true&width=640&lines=Software+%26+Data+Engineering+%40+F%C3%B3rmula+Route;Python+%C2%B7+SQL+%C2%B7+C%2B%2B;Telemetry%2C+data+pipelines+and+embedded+systems;Building+with+AI+agents+every+day" alt="Typing SVG" />
