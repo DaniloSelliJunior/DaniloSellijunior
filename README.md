@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Hi, I'm Danilo" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=800&color=C9D1D9&center=true&vCenter=true&width=640&lines=Back-end+with+Python%2C+Django+REST+and+PostgreSQL;Data+pipelines%2C+ETL+and+automated+reports;SQL+%C2%B7+Docker+%C2%B7+CI+%C2%B7+automated+testing;Building+AI+agents%3A+tool+calling+and+text-to-SQL" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=800&color=C9D1D9&center=true&vCenter=true&width=640&lines=Back-end+with+Python%2C+Django+REST+and+PostgreSQL;Data+pipelines%2C+ETL+and+automated+reports;SQL+%C2%B7+Docker+%C2%B7+CI+%C2%B7+automated+testing;Building+with+AI+agents" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -26,7 +26,7 @@ Computer Science student at **UFSCar** (expected 2028). I started in Electrical 
 ## 🛠️ Tech
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,postgres,docker,redis,c,cpp,java,linux,git,githubactions,sklearn,opencv&perline=13" />
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,docker,redis,c,cpp,java,linux,git,githubactions,opencv&perline=12" />
   <br/><br/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
