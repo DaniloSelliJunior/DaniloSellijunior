@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="assets/banner-cars.svg" width="100%" alt="Hi, I'm Danilo" />
+<img src="assets/banner.svg" width="100%" alt="Hi, I'm Danilo" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=800&color=C9D1D9&center=true&vCenter=true&width=640&lines=Software+%26+Data+Engineering+%40+F%C3%B3rmula+Route;Python+%C2%B7+SQL+%C2%B7+C%2B%2B;Telemetry%2C+data+pipelines+and+embedded+systems;Building+with+AI+agents+every+day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=800&color=C9D1D9&center=true&vCenter=true&width=640&lines=Back-end+with+Python%2C+Django+REST+and+PostgreSQL;Data+pipelines%2C+ETL+and+automated+reports;SQL+%C2%B7+Docker+%C2%B7+CI+%C2%B7+automated+testing;Building+AI+agents%3A+tool+calling+and+text-to-SQL" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -13,21 +13,21 @@
 
 </div>
 
-Computer Science student at **UFSCar** (expected 2028). I started in Electrical Engineering at **EESC-USP** (2022–2024) before transferring to Computer Science. I like building software that solves real problems and I enjoy working across areas: data, AI, back-end and embedded systems. Recent work ranges from a telemetry data pipeline my racing team uses to a real-time auction platform built in 8 hours.
+Computer Science student at **UFSCar** (expected 2028). I started in Electrical Engineering at **EESC-USP** (2022–2024) before transferring to Computer Science. I like building software that solves real problems and I enjoy working across areas: data, AI and back-end. Recent work ranges from a telemetry data pipeline my racing team uses to a real-time auction platform built in 8 hours.
 
 ## 🧭 What I do
 
-- 🏎️ **Data and telemetry:** nearly 3 years in Formula SAE. I was part of **EESC-USP Formula SAE**, where I led the electronics and data acquisition subsystem, and today I build telemetry software at **Fórmula Route UFSCar**.
 - ⚙️ **Back-end:** REST APIs in Python with Django REST Framework, PostgreSQL and Docker, with automated tests and CI. I also program in C, C++ and Java.
+- 📊 **Data engineering:** pipelines that parse, validate and resample raw binary data, with KPI engines and automated HTML/PDF reports, plus PostgreSQL databases with business rules in PL/pgSQL. My telemetry pipeline is used by my Formula SAE team.
 - 🤖 **Building with AI:** I develop with LLMs (Claude, Gemini) every day, using shared context files to orchestrate coding agents and automated tests to check what they generate.
+- 🏎️ **Formula SAE:** nearly 3 years in student racing teams. At **EESC-USP Formula SAE** I led the electronics and data acquisition subsystem (4th place overall at Formula SAE Brasil 2023), and today I build software and data tools at **Fórmula Route UFSCar**, supporting nearly every subsystem of the car.
 - 🎤 **Community and leadership:** Director of Content at **SECOMP UFSCar** (Computing Week).
 
 ## 🛠️ Tech
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,postgres,docker,redis,c,cpp,java,linux,git,githubactions,sklearn,opencv,raspberrypi&perline=14" />
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,docker,redis,c,cpp,java,linux,git,githubactions,sklearn,opencv&perline=13" />
   <br/><br/>
-  <img src="https://img.shields.io/badge/MicroPython-2B2728?style=flat-square&logo=micropython&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
@@ -55,14 +55,6 @@ A live auction platform built by a team of 3 in 8 hours and deployed on a VM. I 
 - A worker that opens and closes auctions on time and survives restarts
 - API contract written up front and an `AGENTS.md` file as shared context for the team's agents (Claude and Gemini)
 
-### [pico-ecu-bench](https://github.com/DaniloSelliJunior/pico-ecu-bench)
-
-A bench engine control unit (ECU) for a single-cylinder 4-stroke engine, in **MicroPython** on the **Raspberry Pi Pico**. The engine is simulated on the board, while the pedal, electronic throttle, ignition and injection pulses run on real hardware (computer architecture course project).
-
-- Injection and ignition maps (RPM × throttle) with bilinear interpolation, closed-loop lambda correction, idle PI control, rev limiter and fuel cut on deceleration
-- Timer interrupt every 5 ms with deferred processing and multi-rate tasks (200, 100, 50, 10 and 4 Hz)
-- CSV telemetry over USB serial, with scripts to capture and plot on the PC
-
 ### [warehouse-fifo-db](https://github.com/DaniloSelliJunior/warehouse-fifo-db)
 
 **PostgreSQL** database for warehouse addressing and stock control, with FIFO output and expiry date handling (academic group project). I implemented the database and the FIFO output rules in **PL/pgSQL**.
@@ -73,6 +65,7 @@ A bench engine control unit (ECU) for a single-cylinder 4-stroke engine, in **Mi
 
 - [Industrial defect detection (MVTec AD)](https://github.com/vtorlima/industrial-defect-detection): image processing course project, in a pair. Classical computer vision with stratified cross-validation; pixel AUROC from 0.83 to 0.90 on the development set *(in progress)*.
 - [competitive-programming](https://github.com/DaniloSelliJunior/competitive-programming): C++ solutions from Codeforces (weekly M@U sessions at UFSCar). Solutions from the Algorithm Design and Analysis course (beecrowd) are coming soon.
+- [pico-ecu-bench](https://github.com/DaniloSelliJunior/pico-ecu-bench): bench engine control unit (ECU) in MicroPython on a Raspberry Pi Pico, with a simulated engine and real-time multi-rate control loops (computer architecture course project).
 
 </details>
 

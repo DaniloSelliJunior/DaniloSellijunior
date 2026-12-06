@@ -90,7 +90,7 @@
   <rect width="1200" height="340" fill="url(#fbg)"/>
   <g class="fade">
     <text class="t" x="600" y="74" text-anchor="middle" font-size="52" font-weight="700" fill="#ffffff">Hi, I'm Danilo</text>
-    <text class="t" x="600" y="112" text-anchor="middle" font-size="20" fill="#9da7b3">Computer Science @ UFSCar  ·  Software &amp; Data  ·  Formula SAE</text>
+    <text class="t" x="600" y="112" text-anchor="middle" font-size="20" fill="#9da7b3">Computer Science @ UFSCar  ·  Software &amp; Data Engineering</text>
   </g>
   <rect x="0" y="134" width="1200" height="16" fill="#0d1117"/>
   <rect x="0" y="134" width="8" height="8" fill="#e6edf3"/>
