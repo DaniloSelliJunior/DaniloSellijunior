@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" width="100%" alt="Hi, I'm Danilo" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=800&color=C9D1D9&center=true&vCenter=true&width=640&lines=Back-end+with+Python%2C+Django+REST+and+PostgreSQL;Data+pipelines%2C+ETL+and+automated+reports;SQL+%C2%B7+Docker+%C2%B7+CI+%C2%B7+automated+testing;Building+with+AI+agents" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=800&color=C9D1D9&center=true&vCenter=true&width=640&lines=Back-end+with+Python+and+PostgreSQL;Data+pipelines%2C+ETL+and+automated+reports;SQL+%C2%B7+Docker+%C2%B7+CI+%C2%B7+automated+testing;Building+with+AI+agents" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -17,7 +17,7 @@ Computer Science student at **UFSCar** (expected 2028). I started in Electrical 
 
 ## 🧭 What I do
 
-- ⚙️ **Back-end:** REST APIs in Python with Django REST Framework, PostgreSQL and Docker, with automated tests and CI. I also program in C, C++ and Java.
+- ⚙️ **Back-end:** REST APIs in Python, PostgreSQL and Docker, with automated tests and CI. I also program in C, C++ and Java.
 - 📊 **Data engineering:** pipelines that parse, validate and resample raw binary data, with KPI engines and automated HTML/PDF reports, plus PostgreSQL databases with business rules in PL/pgSQL. My telemetry pipeline is used by my Formula SAE team.
 - 🤖 **Building with AI:** I develop with LLMs (Claude, Gemini) every day, using shared context files to orchestrate coding agents and automated tests to check what they generate.
 - 🏎️ **Formula SAE:** nearly 3 years in student racing teams. At **EESC-USP Formula SAE** I led the electronics and data acquisition subsystem (4th place overall at Formula SAE Brasil 2023), and today I build software and data tools at **Fórmula Route UFSCar**, supporting nearly every subsystem of the car.
@@ -26,7 +26,7 @@ Computer Science student at **UFSCar** (expected 2028). I started in Electrical 
 ## 🛠️ Tech
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,postgres,docker,redis,c,cpp,java,linux,git,githubactions,opencv&perline=12" />
+  <img src="https://skillicons.dev/icons?i=python,postgres,docker,c,cpp,java,linux,git,githubactions,opencv&perline=12" />
   <br/><br/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
