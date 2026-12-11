@@ -55,9 +55,13 @@ A live auction platform built by a team of 3 in 8 hours and deployed on a VM. I 
 - A worker that opens and closes auctions on time and survives restarts
 - API contract written up front and an `AGENTS.md` file as shared context for the team's agents (Claude and Gemini)
 
-### [warehouse-fifo-db](https://github.com/DaniloSelliJunior/warehouse-fifo-db)
+### [Salvaí](https://github.com/DaniloSelliJunior/salvai) · 🚧 in progress
 
-**PostgreSQL** database for warehouse addressing and stock control, with FIFO output and expiry date handling (academic group project). I implemented the database and the FIFO output rules in **PL/pgSQL**.
+A study app for university students: you upload your course files (schedule, syllabus, slides, problem sets, past exams) and the app organizes everything by semester and course. Nothing is saved without the student confirming it. The AI features (class and exam calendar, grade calculator, clickable topic map, Q&A that cites file and page) come in the next stages.
+
+- Stage 1 of 10 is done: create semesters and courses, upload PDFs and images, and open them again after a restart
+- TypeScript, Next.js, Tailwind CSS, SQLite with Drizzle ORM and Vitest; the AI provider sits behind my own interface so it can be swapped
+- Full spec (user stories, screens, data model, UML and stages) written up front in `AGENTS.md`, the same way I coordinate coding agents on other projects
 
 <details>
 <summary><b>Other projects</b></summary>
